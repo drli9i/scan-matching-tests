@@ -11,3 +11,14 @@ You may run FSM's code for each dataset with
 ./s2msm_node 5 100 0 17479 0.05 0.035 0 0 0 0 360 360 FMT mit_killian
 
 ```
+
+## Licensing
+
+The code of this repository is MIT. See [LICENSE](LICENSE).
+
+Four files come from the [CSM library](https://github.com/AndreaCensi/csm) of Andrea Censi and stay under LGPL v3. See the [licence text](third_party_licenses/csm/LICENSE.txt).
+
+- `include/egsl.h` and `include/egsl_macros.h` are unmodified copies.
+- `include/gpm.h` and `src/gpm.cpp` are modified copies.
+
+The scans under `datasets/aces`, `datasets/fr079`, `datasets/intel`, `datasets/mit_csail` and `datasets/mit_killian` come from the [SLAM evaluation data sets of the University of Freiburg](http://ais.informatik.uni-freiburg.de/slamevaluation/datasets.php). The MIT licence does not cover them.
