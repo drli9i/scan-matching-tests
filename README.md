@@ -16,6 +16,8 @@ You may run FSM's code for each dataset with
 
 The code of this repository is MIT. See [LICENSE](LICENSE).
 
+The logs under `logs` are CC BY 4.0. See the [licence text](https://creativecommons.org/licenses/by/4.0/legalcode).
+
 Four files come from the [CSM library](https://github.com/AndreaCensi/csm) of Andrea Censi and stay under LGPL v3. See the [licence text](third_party_licenses/csm/LICENSE.txt).
 
 - `include/egsl.h` and `include/egsl_macros.h` are unmodified copies.
