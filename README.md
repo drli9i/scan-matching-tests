@@ -21,4 +21,4 @@ Four files come from the [CSM library](https://github.com/AndreaCensi/csm) of An
 - `include/egsl.h` and `include/egsl_macros.h` are unmodified copies.
 - `include/gpm.h` and `src/gpm.cpp` are modified copies.
 
-The scans under `datasets/aces`, `datasets/fr079`, `datasets/intel`, `datasets/mit_csail` and `datasets/mit_killian` come from the [SLAM evaluation data sets of the University of Freiburg](http://ais.informatik.uni-freiburg.de/slamevaluation/datasets.php). The MIT licence does not cover them.
+The scans under `datasets/aces`, `datasets/fr079`, `datasets/intel`, `datasets/mit_csail` and `datasets/mit_killian` come from the [SLAM evaluation data sets of the University of Freiburg](http://ais.informatik.uni-freiburg.de/slamevaluation/datasets.php). The scans under `datasets/censi` are Andrea Censi's. The MIT licence does not cover any of these scans.
